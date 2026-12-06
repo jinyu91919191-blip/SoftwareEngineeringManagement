@@ -22,6 +22,13 @@
 补充入口：[实验A执行包](experiments/A/README.md)、[团队分工与验收](docs/team-and-acceptance.md)、[提交核对表](docs/submission-checklist.md)。
 所有十类产物属于同一项目。decision-log.md、retrospective.md均在仓库根目录；规划与实施材料按_bmad-output默认目录组织。
 
+## 小组成员
+
+| 姓名  | 学号         | 角色  | 分工                             |
+| --- | ---------- | --- | ------------------------------ |
+| 周乐轩 | 2601020073 | P1  | 需求与范围、决策审阅、交付统筹；页面与演示          |
+| 林瑾  | 2601020011 | P2  | 架构与接口契约、库存事务、后台与并发；自动化测试与可运行核验 |
+
 ## 1. 本地运行：Ubuntu / Linux / macOS
 
 前置：Python 3.12（含 venv、pip 和 SQLite 3.35+），安装依赖时可访问 Python 包源。Ubuntu 若缺少 venv，请自行安装对应的 python3.12-venv。进入解压后的 `sports-equipment-reservation` 目录执行：
