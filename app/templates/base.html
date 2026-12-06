@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token }}"><title>{% block title %}体育部 · 器材预约{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}"><script defer src="{{ url_for('static',filename='app.js') }}"></script></head>
+<body><header><div class="brand"><span class="mark">体</span><a href="/equipment">校园体育部 <small>器材预约</small></a></div>
+{% if current_user %}<nav><a href="/equipment">器材目录</a>{% if current_user.role=='student' %}<a href="/reservations">我的预约</a>{% else %}<a href="/admin">资源管理</a><a href="/admin/reservations">预约与履约</a>{% endif %}</nav><div class="identity"><span>{{ current_user.student_no }}</span><form method="post" action="/auth/logout"><input type="hidden" name="csrf_token" value="{{ csrf_token }}"><button class="text-button">退出</button></form></div>{% endif %}</header>
+<main>{% block content %}{% endblock %}</main><div id="toast" role="status" aria-live="polite" hidden></div>
+<footer><span>校园体育资源服务</span><span>固定时段预约 · 按时领取归还 · Asia/Shanghai</span></footer></body></html>

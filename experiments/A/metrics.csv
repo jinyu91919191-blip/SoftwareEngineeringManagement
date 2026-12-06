@@ -1,0 +1,3 @@
+condition,story,operator,tool,model,execution_date,conversation_rounds,review_first_pass,context_violations,adr_conflicts,rework_story_count,implementation_minutes,review_and_fix_minutes,allocated_planning_minutes,evidence_path
+X,ST-2.3,,,,,,,,,,,,,
+Y,ST-3.4,,,,,,,,,,,,,

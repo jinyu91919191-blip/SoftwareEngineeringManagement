@@ -1,0 +1,1 @@
+{% if data.total > data.per_page %}<div class="pager"><span>共 {{ data.total }} 条 · 第 {{ data.page }} 页</span>{% if data.page>1 %}<a class="button secondary" href="{{ pagination_url(data.page-1) }}">上一页</a>{% endif %}{% if data.page*data.per_page < data.total %}<a class="button secondary" href="{{ pagination_url(data.page+1) }}">下一页</a>{% endif %}</div>{% endif %}

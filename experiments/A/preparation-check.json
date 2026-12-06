@@ -1,0 +1,27 @@
+{
+  "status": "baselines_prepared_not_experiment_run",
+  "common_business_sha256": "5031f2f5cc8095e6346a828b22eedf777379ef7b7b8414b9fb29d81398930b83",
+  "conditions": {
+    "X": {
+      "directory": "X",
+      "target_story": "ST-2.3",
+      "planning_supplied": true
+    },
+    "Y": {
+      "directory": "Y",
+      "target_story": "ST-3.4",
+      "planning_supplied": false
+    }
+  },
+  "verification": {
+    "preparation_script": "success",
+    "common_baseline_compiles": true,
+    "Y_contains_planning_directory": false,
+    "Y_basic_auth_tests": {
+      "passed": 8,
+      "failed": 0
+    },
+    "experiment_execution": "not_run",
+    "not_a_planning_vs_oral_result": true
+  }
+}

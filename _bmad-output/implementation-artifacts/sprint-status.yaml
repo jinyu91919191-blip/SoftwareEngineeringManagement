@@ -1,0 +1,372 @@
+project: 学校体育部器材预约系统
+version: '1.1'
+prepared_at: '2026-12-06'
+timezone: Asia/Shanghai
+project_period:
+  start: '2026-11-11'
+  end: '2026-12-09'
+  duration_days: 28
+status_basis: 最终材料快照：源码与127项自动化验证已具备，12故事为review待人工验收；日期仍为原计划，不伪造历史提交。
+source_documents:
+  brief: ../planning-artifacts/product-brief.md
+  prd: ../planning-artifacts/PRD.md
+  architecture: ../planning-artifacts/architecture.md
+  epics: ../planning-artifacts/epics.md
+  context: ../project-context.md
+team_roles:
+  P1: 周乐轩（需求与范围、决策审阅、交付统筹；页面与演示）
+  P2: 林瑾（架构与契约、库存事务与并发核验；测试与可运行核验）
+  P3: 共担（页面/演示：周乐轩；测试/核验：林瑾）
+allowed_story_states:
+- draft
+- ready
+- in-progress
+- review
+- done
+- blocked
+state_policy:
+  ready: 文档基线已形成，依赖可能尚未实现；开工前确认依赖完成。
+  done: 实现、AC 测试、代码评审修复及人类验收全部具备。
+  blocked: 必须填写原因与解除条件。
+milestones:
+- id: M1
+  planned_date: '2026-11-17'
+  goal: 产品简报与 PRD 评审
+  status: planned
+- id: M2
+  planned_date: '2026-11-24'
+  goal: 架构、故事与实施就绪检查
+  status: planned
+- id: M3
+  planned_date: '2026-12-01'
+  goal: 冲刺一核心版本及复盘
+  status: planned
+- id: M4
+  planned_date: '2026-12-08'
+  goal: 冲刺二完成、全局验证与复盘
+  status: planned
+- id: SUBMIT
+  planned_date: '2026-12-09'
+  goal: 最终提交 GitHub 链接
+  status: planned
+sprints:
+- id: sprint-1
+  start: '2026-11-25'
+  end: '2026-12-01'
+  status: review
+  goal: 学生核心预约闭环
+  planned_points: 21
+  stories:
+  - ST-1.1
+  - ST-1.2
+  - ST-1.3
+  - ST-1.4
+  - ST-2.1
+  - ST-2.2
+  - ST-2.4
+- id: sprint-2
+  start: '2026-12-02'
+  end: '2026-12-08'
+  status: review
+  goal: 运营履约、实验 A 与整体质量验证
+  planned_points: 16
+  stories:
+  - ST-2.3
+  - ST-3.1
+  - ST-3.2
+  - ST-3.3
+  - ST-3.4
+epics:
+  EP-1:
+    status: review
+    stories:
+    - ST-1.1
+    - ST-1.2
+    - ST-1.3
+    - ST-1.4
+  EP-2:
+    status: review
+    stories:
+    - ST-2.1
+    - ST-2.2
+    - ST-2.3
+    - ST-2.4
+  EP-3:
+    status: review
+    stories:
+    - ST-3.1
+    - ST-3.2
+    - ST-3.3
+    - ST-3.4
+stories:
+  ST-1.1:
+    title: 本地身份与会话
+    status: review
+    epic: EP-1
+    sprint: sprint-1
+    owner_role: P2
+    estimate_points: 3
+    depends_on: []
+    document: ../planning-artifacts/stories/ST-1.1.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-1.2:
+    title: 器材目录、搜索与详情
+    status: review
+    epic: EP-1
+    sprint: sprint-1
+    owner_role: P3
+    estimate_points: 2
+    depends_on:
+    - ST-1.1
+    document: ../planning-artifacts/stories/ST-1.2.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-1.3:
+    title: 固定时段及余量查询
+    status: review
+    epic: EP-1
+    sprint: sprint-1
+    owner_role: P2
+    estimate_points: 3
+    depends_on:
+    - ST-1.2
+    document: ../planning-artifacts/stories/ST-1.3.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-1.4:
+    title: 预约约束、幂等及并发保护
+    status: review
+    epic: EP-1
+    sprint: sprint-1
+    owner_role: P2
+    estimate_points: 5
+    depends_on:
+    - ST-1.1
+    - ST-1.3
+    document: ../planning-artifacts/stories/ST-1.4.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-2.1:
+    title: 学生提交预约
+    status: review
+    epic: EP-2
+    sprint: sprint-1
+    owner_role: P3
+    estimate_points: 3
+    depends_on:
+    - ST-1.4
+    document: ../planning-artifacts/stories/ST-2.1.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-2.2:
+    title: 本人预约列表与详情
+    status: review
+    epic: EP-2
+    sprint: sprint-1
+    owner_role: P3
+    estimate_points: 2
+    depends_on:
+    - ST-2.1
+    - ST-2.4
+    document: ../planning-artifacts/stories/ST-2.2.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-2.3:
+    title: 开始前取消预约
+    status: review
+    epic: EP-2
+    sprint: sprint-2
+    owner_role: P2
+    estimate_points: 3
+    depends_on:
+    - ST-2.2
+    document: ../planning-artifacts/stories/ST-2.3.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-2.4:
+    title: 到期未领取与状态一致性
+    status: review
+    epic: EP-2
+    sprint: sprint-1
+    owner_role: P2
+    estimate_points: 3
+    depends_on:
+    - ST-1.4
+    document: ../planning-artifacts/stories/ST-2.4.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-3.1:
+    title: 器材与时段配额维护
+    status: review
+    epic: EP-3
+    sprint: sprint-2
+    owner_role: P2
+    estimate_points: 5
+    depends_on:
+    - ST-1.1
+    - ST-1.3
+    - ST-1.4
+    document: ../planning-artifacts/stories/ST-3.1.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-3.2:
+    title: 管理员预约检索
+    status: review
+    epic: EP-3
+    sprint: sprint-2
+    owner_role: P3
+    estimate_points: 2
+    depends_on:
+    - ST-2.2
+    - ST-2.4
+    document: ../planning-artifacts/stories/ST-3.2.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-3.3:
+    title: 管理员领取登记
+    status: review
+    epic: EP-3
+    sprint: sprint-2
+    owner_role: P2
+    estimate_points: 3
+    depends_on:
+    - ST-3.2
+    - ST-3.1
+    document: ../planning-artifacts/stories/ST-3.3.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+  ST-3.4:
+    title: 管理员归还登记与持久化核验
+    status: review
+    epic: EP-3
+    sprint: sprint-2
+    owner_role: P3
+    estimate_points: 3
+    depends_on:
+    - ST-3.3
+    document: ../planning-artifacts/stories/ST-3.4.md
+    actual_started_at: null
+    actual_completed_at: null
+    evidence:
+      commit: null
+      tests: ../../evidence/pytest-results.xml
+      review: null
+      human_acceptance: null
+      automated_traceability: ../../docs/traceability.md
+    blocker: null
+experiment_a:
+  status: planned
+  planned_date: null
+  x_story: ST-2.3
+  y_story: ST-3.4
+  actual_date: null
+  operator: null
+  model: null
+  raw_results: null
+  controls: 同操作者、同一天、同工具同模型、同标准评审；执行前复核复杂度与隔离目录；计划日期可依真实进度调整。
+  materials: ../../experiments/A/README.md
+  note: 对照尚未执行；代码和业务测试不是实验A数据。
+experiment_b:
+  status: omitted
+  reason: 按课程老师补充通知不执行临时变更实验。
+global_validation:
+  NFR-01:
+    status: local_passed
+    evidence: ../../evidence/TEST_REPORT.md
+  NFR-02:
+    status: local_passed
+    evidence: ../../evidence/TEST_REPORT.md
+  NFR-03:
+    status: local_evidence_available_pending_acceptance
+    evidence: ../../evidence/TEST_REPORT.md
+  NFR-04:
+    status: local_evidence_available_pending_acceptance
+    evidence: ../../evidence/TEST_REPORT.md
+  NFR-05:
+    status: local_evidence_available_pending_acceptance
+    evidence: ../../evidence/TEST_REPORT.md
+change_history:
+- date: '2026-12-06'
+  type: planning_baseline
+  description: 生成前六项规划产物及 12 份故事卡；未补写软件开发执行历史。
+- date: '2026-12-06'
+  type: final_document_review
+  description: 新增根目录决策日志与复盘、完善README与录屏计划；故事为review，人工验收和实验A不代填。
