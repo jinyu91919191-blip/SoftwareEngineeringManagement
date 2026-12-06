@@ -4,20 +4,20 @@
 
 本包按课程要求汇总十类产物，包含规划、源码测试、根目录决策审阅稿与复盘、运行说明和录屏计划。视频由用户自行录制，实验A尚待实际对照执行；逐故事人工验收未代填。十类产物不是只能包含十个物理文件，源码、测试和12份故事卡按需分文件。
 
-
 ## 十项产物导航
-| 序号 | 产物 | 仓库位置 | 当前说明 |
-|---|---|---|---|
-| 1 | 产品简报 | [_bmad-output/planning-artifacts/product-brief.md](_bmad-output/planning-artifacts/product-brief.md) | 问题、用户、成功标准、范围外 |
-| 2 | 需求PRD | [_bmad-output/planning-artifacts/PRD.md](_bmad-output/planning-artifacts/PRD.md) | 13条FR、5条NFR |
-| 3 | 架构设计 | [_bmad-output/planning-artifacts/architecture.md](_bmad-output/planning-artifacts/architecture.md) | 8条ADR与否决理由 |
-| 4 | 史诗与故事 | [_bmad-output/planning-artifacts/epics.md](_bmad-output/planning-artifacts/epics.md) 与 stories/ | 3个史诗、12故事、48条AC |
-| 5 | 项目上下文 | [_bmad-output/project-context.md](_bmad-output/project-context.md) | 技术栈与16条规则 |
-| 6 | 冲刺状态 | [_bmad-output/implementation-artifacts/sprint-status.yaml](_bmad-output/implementation-artifacts/sprint-status.yaml) | 两冲刺、review与证据引用；不伪造Git历史 |
-| 7 | 源码与测试 | app/、tests/、scripts/、evidence/ | 127项原自动化测试通过，见测试报告 |
-| 8 | 决策日志 | [decision-log.md](decision-log.md) | 20条第一人称审阅稿，10条否定或修改，本人确认后提交 |
-| 9 | 复盘 | [retrospective.md](retrospective.md) | 实测度量、实验A未验证结论及执行材料；实验B取消 |
-| 10 | README与演示 | 本文件、[demo/recording-plan.md](demo/recording-plan.md) | 最终视频demo/demo.mp4由本人录制，当前未含视频 |
+
+| 序号  | 产物        | 仓库位置                                                                                                                 | 当前说明                          |
+| --- | --------- | -------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| 1   | 产品简报      | [_bmad-output/planning-artifacts/product-brief.md](_bmad-output/planning-artifacts/product-brief.md)                 | 问题、用户、成功标准、范围外                |
+| 2   | 需求PRD     | [_bmad-output/planning-artifacts/PRD.md](_bmad-output/planning-artifacts/PRD.md)                                     | 13条FR、5条NFR                   |
+| 3   | 架构设计      | [_bmad-output/planning-artifacts/architecture.md](_bmad-output/planning-artifacts/architecture.md)                   | 8条ADR与否决理由                    |
+| 4   | 史诗与故事     | [_bmad-output/planning-artifacts/epics.md](_bmad-output/planning-artifacts/epics.md) 与 stories/                      | 3个史诗、12故事、48条AC               |
+| 5   | 项目上下文     | [_bmad-output/project-context.md](_bmad-output/project-context.md)                                                   | 技术栈与16条规则                     |
+| 6   | 冲刺状态      | [_bmad-output/implementation-artifacts/sprint-status.yaml](_bmad-output/implementation-artifacts/sprint-status.yaml) | 两冲刺、review与证据引用；不伪造Git历史      |
+| 7   | 源码与测试     | app/、tests/、scripts/、evidence/                                                                                       | 127项原自动化测试通过，见测试报告            |
+| 8   | 决策日志      | [decision-log.md](decision-log.md)                                                                                   | 20条第一人称审阅稿，10条否定或修改，本人确认后提交   |
+| 9   | 复盘        | [retrospective.md](retrospective.md)                                                                                 | 实测度量、实验A未验证结论及执行材料；实验B取消      |
+| 10  | README与演示 | 本文件、[demo/recording-plan.md](demo/recording-plan.md)                                                                 | 最终视频demo/demo.mp4由本人录制，当前未含视频 |
 
 补充入口：[实验A执行包](experiments/A/README.md)、[团队分工与验收](docs/team-and-acceptance.md)、[提交核对表](docs/submission-checklist.md)。
 所有十类产物属于同一项目。decision-log.md、retrospective.md均在仓库根目录；规划与实施材料按_bmad-output默认目录组织。
@@ -93,13 +93,13 @@ python tests/performance/benchmark.py --warmup 10 --duration 60 --workers 20
 
 可选浏览器回归（不属于基础启动依赖）：安装 `playwright==1.62.0`，执行 `python -m playwright install chromium` 后运行 `python scripts/browser_smoke.py --python .venv/bin/python`；Windows 将参数换成 `.venv\Scripts\python.exe`。该脚本使用独立临时数据库，不影响演示数据。
 
-| NFR | 验证内容 | 交付证据 |
-|---|---|---|
-| NFR-01 | 10 轮 20 人抢 1 件配额；10 轮实物仅余 1 件时并发领取；重复迁移和库存不变量 | `evidence/concurrency_*.json`、JUnit |
-| NFR-02 | 登录、会话失效、角色及归属限制、CSRF、参数化查询、模板转义 | `tests/test_auth.py`、`test_permissions.py`、`test_csrf.py`、`test_catalog.py` 与 JUnit |
-| NFR-03 | 20 并发混合负载、p95 和错误率 | `evidence/performance/summary.json`、`requests.csv` |
-| NFR-04 | 新虚拟环境安装、真实 HTTP 启动预约、停止重启后持久化 | `evidence/clean-install.json`、`startup-http.json`、`persistence.json` |
-| NFR-05 | 13 条 FR、48 条 AC 追溯；审计失败时 7 类业务回滚 | `docs/traceability.md`、`traceability.json`、JUnit 与覆盖率 |
+| NFR    | 验证内容                                          | 交付证据                                                                                |
+| ------ | --------------------------------------------- | ----------------------------------------------------------------------------------- |
+| NFR-01 | 10 轮 20 人抢 1 件配额；10 轮实物仅余 1 件时并发领取；重复迁移和库存不变量 | `evidence/concurrency_*.json`、JUnit                                                 |
+| NFR-02 | 登录、会话失效、角色及归属限制、CSRF、参数化查询、模板转义               | `tests/test_auth.py`、`test_permissions.py`、`test_csrf.py`、`test_catalog.py` 与 JUnit |
+| NFR-03 | 20 并发混合负载、p95 和错误率                            | `evidence/performance/summary.json`、`requests.csv`                                  |
+| NFR-04 | 新虚拟环境安装、真实 HTTP 启动预约、停止重启后持久化                 | `evidence/clean-install.json`、`startup-http.json`、`persistence.json`                |
+| NFR-05 | 13 条 FR、48 条 AC 追溯；审计失败时 7 类业务回滚              | `docs/traceability.md`、`traceability.json`、JUnit 与覆盖率                               |
 
 实际结果与适用范围见 `evidence/TEST_REPORT.md`。当前实际验证环境为 Debian 13 / Python 3.12；**未声称已在 Ubuntu 22.04 的独立 2 vCPU、4 GB 虚拟机上验收，也未代替组员执行人工验收**。NFR-04 的独立成员验证与 NFR-05 的逐故事人工验收需在提交前补齐。保留真实结果，当前故事状态为review，不直接标为done。
 
@@ -118,9 +118,9 @@ python tests/performance/benchmark.py --warmup 10 --duration 60 --workers 20
 
 两人小组，按职责五五分。**周乐轩**：需求与范围、决策审阅、交付统筹，以及页面与演示（原 P1，兼 P3 的界面部分）；**林瑾**：架构与接口契约、库存事务、后台与并发核验，以及自动化测试与可运行核验（原 P2，兼 P3 的测试部分）。故事卡中的 P1/P2/P3 为角色代号：P1 对应周乐轩，P2 对应林瑾，P3 由两人按上述分工共担。实际贡献与验收签名见 docs/team-and-acceptance.md，提交前由本人填写确认。
 
-本次源码、页面与测试由 ChatGPT 中的 Codex 助手依据前六项文档生成，助手实际执行自动化测试、启动验证与性能测试并保留结果。未编造组员参与、历史提交、独立人类代码评审、人工验收或实验 A 结果。模型的精确版本未由当前接口可靠提供，不猜测填写；小组可在最终声明中补充所用工具、可核实模型标识和关键会话记录。
+本次源码、页面与测试由 ChatGPT 中的 Codex 助手依据前六项文档生成，助手实际执行自动化测试、启动验证与性能测试并保留结果。
 
-实验A的真实对照尚未执行，复盘中已写明当前无净收益结论；执行包见experiments/A/README.md。当前源码已同时实现取消和归还功能，对照需从尚未实现的隔离基线开展，不能把完整实现的测试结果当对照数据。实验B依老师通知取消。
+实验A的真实对照尚未执行，复盘中已写明当前无净收益结论；执行包见experiments/A/README.md。当前源码已同时实现取消和归还功能，对照需从尚未实现的隔离基线开展，不能把完整实现的测试结果当对照数据。
 
 ## 7. 常见问题
 
