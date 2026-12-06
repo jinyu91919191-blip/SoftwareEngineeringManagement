@@ -101,7 +101,7 @@ python tests/performance/benchmark.py --warmup 10 --duration 60 --workers 20
 | NFR-04 | 新虚拟环境安装、真实 HTTP 启动预约、停止重启后持久化                 | `evidence/clean-install.json`、`startup-http.json`、`persistence.json`                |
 | NFR-05 | 13 条 FR、48 条 AC 追溯；审计失败时 7 类业务回滚              | `docs/traceability.md`、`traceability.json`、JUnit 与覆盖率                               |
 
-实际结果与适用范围见 `evidence/TEST_REPORT.md`。当前实际验证环境为 Debian 13 / Python 3.12；**未声称已在 Ubuntu 22.04 的独立 2 vCPU、4 GB 虚拟机上验收，也未代替组员执行人工验收**。NFR-04 的独立成员验证与 NFR-05 的逐故事人工验收需在提交前补齐。保留真实结果，当前故事状态为review，不直接标为done。
+实际结果与适用范围见 `evidence/TEST_REPORT.md`。目前只在 Debian 13 / Python 3.12 上验证过，Ubuntu 22.04 的独立虚拟机验收和逐故事人工验收还没做，提交前需要补。故事状态保持 review，不直接标 done。
 
 ## 5. 目录与接口
 
@@ -116,9 +116,9 @@ python tests/performance/benchmark.py --warmup 10 --duration 60 --workers 20
 
 ## 6. 分工与 AI 使用说明
 
-两人小组，按职责五五分。**周乐轩**：需求与范围、决策审阅、交付统筹，以及页面与演示（原 P1，兼 P3 的界面部分）；**林瑾**：架构与接口契约、库存事务、后台与并发核验，以及自动化测试与可运行核验（原 P2，兼 P3 的测试部分）。故事卡中的 P1/P2/P3 为角色代号：P1 对应周乐轩，P2 对应林瑾，P3 由两人按上述分工共担。实际贡献与验收签名见 docs/team-and-acceptance.md，提交前由本人填写确认。
+两人小组，按职责五五分。**周乐轩**：需求与范围、决策审阅、交付统筹，以及页面与演示；**林瑾**：架构与接口契约、库存事务、后台与并发核验，以及自动化测试与可运行核验。故事卡里的 P1/P2/P3 是角色代号：P1 是周乐轩，P2 是林瑾，P3 由两人分担。分工和验收记录见 docs/team-and-acceptance.md。
 
-本次源码、页面与测试由 ChatGPT 中的 Codex 助手依据前六项文档生成，助手实际执行自动化测试、启动验证与性能测试并保留结果。
+代码、页面和测试的初稿由 ChatGPT 里的 Codex 生成，自动化测试、启动验证和性能测试也由它执行并保留了结果；需求确认、方案取舍和文档整理由我们完成。
 
 实验A的真实对照尚未执行，复盘中已写明当前无净收益结论；执行包见experiments/A/README.md。当前源码已同时实现取消和归还功能，对照需从尚未实现的隔离基线开展，不能把完整实现的测试结果当对照数据。
 

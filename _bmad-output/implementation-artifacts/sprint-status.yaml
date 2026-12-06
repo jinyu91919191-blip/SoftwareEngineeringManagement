@@ -6,7 +6,7 @@ project_period:
   start: '2026-11-11'
   end: '2026-12-09'
   duration_days: 28
-status_basis: 最终材料快照：源码与127项自动化验证已具备，12故事为review待人工验收；日期仍为原计划，不伪造历史提交。
+status_basis: 最终材料快照：源码与127项自动化验证已具备，12故事为review待人工验收；日期按原计划填写，没有编造提交记录。
 source_documents:
   brief: ../planning-artifacts/product-brief.md
   prd: ../planning-artifacts/PRD.md
