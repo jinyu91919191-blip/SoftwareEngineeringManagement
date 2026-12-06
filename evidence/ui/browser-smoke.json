@@ -1,0 +1,23 @@
+{
+  "status": "blocked",
+  "passed": null,
+  "attempts": [
+    {
+      "method": "Playwright default headless shell",
+      "result": "browser executable missing"
+    },
+    {
+      "method": "system /usr/bin/chromium",
+      "result": "launcher exists but /usr/lib/chromium/chromium is absent"
+    },
+    {
+      "method": "python -m playwright install chromium --only-shell",
+      "result": "download returned HTTP 403"
+    }
+  ],
+  "fallback_checks": {
+    "server_rendered_pages": "passed in pytest",
+    "javascript_syntax": "node --check passed"
+  },
+  "human_browser_check": "pending"
+}

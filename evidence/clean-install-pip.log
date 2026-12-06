@@ -1,0 +1,24 @@
+Looking in links: /workspace/scratch/fb7bdba3506a/wheels-sports
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/blinker-1.9.0-py3-none-any.whl (from -r requirements.txt (line 1))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/certifi-2026.11.20-py3-none-any.whl (from -r requirements.txt (line 2))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (from -r requirements.txt (line 3))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/click-8.5.1-py3-none-any.whl (from -r requirements.txt (line 4))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/coverage-7.18.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (from -r requirements.txt (line 5))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/flask-3.1.3-py3-none-any.whl (from -r requirements.txt (line 6))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/idna-3.21-py3-none-any.whl (from -r requirements.txt (line 7))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/iniconfig-2.3.1-py3-none-any.whl (from -r requirements.txt (line 8))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/itsdangerous-2.2.0-py3-none-any.whl (from -r requirements.txt (line 9))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/jinja2-3.1.6-py3-none-any.whl (from -r requirements.txt (line 10))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r requirements.txt (line 11))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/packaging-26.4-py3-none-any.whl (from -r requirements.txt (line 12))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/pluggy-1.7.0-py3-none-any.whl (from -r requirements.txt (line 13))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/pygments-2.21.0-py3-none-any.whl (from -r requirements.txt (line 14))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/pytest-8.4.2-py3-none-any.whl (from -r requirements.txt (line 15))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/pytest_cov-7.1.0-py3-none-any.whl (from -r requirements.txt (line 16))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (from -r requirements.txt (line 17))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/requests-2.34.2-py3-none-any.whl (from -r requirements.txt (line 18))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/urllib3-2.8.0-py3-none-any.whl (from -r requirements.txt (line 19))
+Processing /workspace/scratch/fb7bdba3506a/wheels-sports/werkzeug-3.1.9-py3-none-any.whl (from -r requirements.txt (line 20))
+Installing collected packages: urllib3, PyYAML, Pygments, pluggy, packaging, MarkupSafe, itsdangerous, iniconfig, idna, coverage, click, charset-normalizer, certifi, blinker, Werkzeug, requests, pytest, Jinja2, pytest-cov, Flask
+
+Successfully installed Flask-3.1.3 Jinja2-3.1.6 MarkupSafe-3.0.4 PyYAML-6.0.4 Pygments-2.21.0 Werkzeug-3.1.9 blinker-1.9.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 coverage-7.18.0 idna-3.21 iniconfig-2.3.1 itsdangerous-2.2.0 packaging-26.4 pluggy-1.7.0 pytest-8.4.2 pytest-cov-7.1.0 requests-2.34.2 urllib3-2.8.0

@@ -1,0 +1,24 @@
+{
+  "round": 4,
+  "responses": [
+    {
+      "reservation_id": 1,
+      "status": 200,
+      "code": null
+    },
+    {
+      "reservation_id": 2,
+      "status": 409,
+      "code": "INSUFFICIENT_PHYSICAL"
+    }
+  ],
+  "equipment": {
+    "id": 1,
+    "name": "篮球",
+    "unit": "个",
+    "description": "日常运动使用",
+    "total_quantity": 5,
+    "checked_out_quantity": 5,
+    "is_active": 1
+  }
+}

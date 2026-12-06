@@ -1,0 +1,103 @@
+{
+  "executed_at_utc": "2026-12-06T05:46:00.989870+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "os_release": {
+    "NAME": "Debian GNU/Linux",
+    "ID": "debian",
+    "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+    "VERSION_ID": "13",
+    "VERSION": "13 (trixie)",
+    "VERSION_CODENAME": "trixie",
+    "DEBIAN_VERSION_FULL": "13.7",
+    "HOME_URL": "https://www.debian.org/",
+    "SUPPORT_URL": "https://www.debian.org/support",
+    "BUG_REPORT_URL": "https://bugs.debian.org/"
+  },
+  "isolation": "new source copy; no database/cache; new venv; real HTTP subprocess login/booking and restart; full pytest",
+  "dependency_source": "pre-downloaded local wheels (network download time excluded)",
+  "install_and_first_booking_seconds": 5.055,
+  "under_ten_minutes": true,
+  "total_including_pytest_seconds": 8.448,
+  "requirements_sha256": "fd5778297ff34b06c4a9b16bbe7cdf5f79992669b5f5bb3c38151257aa83e46d",
+  "pip_check": "No broken requirements found.",
+  "startup": {
+    "executed_at_utc": "2026-12-06T05:45:57.579924+00:00",
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "os_release": {
+      "NAME": "Debian GNU/Linux",
+      "ID": "debian",
+      "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+      "VERSION_ID": "13",
+      "VERSION": "13 (trixie)",
+      "VERSION_CODENAME": "trixie",
+      "DEBIAN_VERSION_FULL": "13.7",
+      "HOME_URL": "https://www.debian.org/",
+      "SUPPORT_URL": "https://www.debian.org/support",
+      "BUG_REPORT_URL": "https://bugs.debian.org/"
+    },
+    "method": "new empty SQLite file; fresh HTTP server process; real login and booking; stop and start server; compare booking",
+    "initialization_commands": [
+      {
+        "command": "python -m flask --app app init-db",
+        "stdout": "数据库初始化完成。"
+      },
+      {
+        "command": "python -m flask --app app seed-demo",
+        "stdout": "演示账号：admin、20260001、20260002、20260003。密码取自环境变量，不会打印；已有账号不改密码。"
+      }
+    ],
+    "startup_and_first_booking_seconds": 1.116,
+    "under_ten_minutes_excluding_dependency_install": true,
+    "before": {
+      "business_date": "2026-12-07",
+      "cancelled_at": null,
+      "checked_out_at": null,
+      "created_at": "2026-12-06T05:45:57.281417+00:00",
+      "end_at": "2026-12-07T02:00:00.000000+00:00",
+      "equipment_id": 1,
+      "id": 1,
+      "name": "篮球",
+      "overdue": false,
+      "quantity": 1,
+      "reservation_no": "TY-1AC391A7BF8749A2A1B00968B598D8BF",
+      "returned_at": null,
+      "slot_code": "S1",
+      "slot_id": 4,
+      "start_at": "2026-12-07T00:00:00.000000+00:00",
+      "status": "confirmed",
+      "student_no": "20260001",
+      "unit": "个",
+      "user_id": 2
+    },
+    "after": {
+      "business_date": "2026-12-07",
+      "cancelled_at": null,
+      "checked_out_at": null,
+      "created_at": "2026-12-06T05:45:57.281417+00:00",
+      "end_at": "2026-12-07T02:00:00.000000+00:00",
+      "equipment_id": 1,
+      "id": 1,
+      "name": "篮球",
+      "overdue": false,
+      "quantity": 1,
+      "reservation_no": "TY-1AC391A7BF8749A2A1B00968B598D8BF",
+      "returned_at": null,
+      "slot_code": "S1",
+      "slot_id": 4,
+      "start_at": "2026-12-07T00:00:00.000000+00:00",
+      "status": "confirmed",
+      "student_no": "20260001",
+      "unit": "个",
+      "user_id": 2
+    },
+    "persistence_passed": true,
+    "independent_human_acceptance": "pending",
+    "ubuntu_22_04_check": "not run; actual OS recorded above"
+  },
+  "pytest_stdout": "........................................................................ [ 56%]\n.......................................................                  [100%]\n- generated xml file: /tmp/sports-clean-g5hhvs8i/sports-equipment-reservation/evidence/clean-pytest.xml -\n127 passed in 3.03s",
+  "passed": true,
+  "independent_human_check": "pending",
+  "target_ubuntu_check": "not performed; actual OS above"
+}
