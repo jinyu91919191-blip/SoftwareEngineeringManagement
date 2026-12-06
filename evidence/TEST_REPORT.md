@@ -57,7 +57,7 @@
 
 证据：startup-http.json、clean-install.json、clean-pytest.xml、persistence.json、tests/test_persistence.py。
 
-限制：上述为自动化执行，不能冒充独立成员运行；Ubuntu 22.04/Windows 尚未实际执行。README 提供 Linux 与 Windows 命令，提交前请由一位组员在自己的环境实测并记录结果。
+限制：以上都是自动化执行的结果，不是组员在自己机器上独立跑的；Ubuntu 22.04 目标环境还没执行，Windows 上只跑过 pytest，没做浏览器点检。提交前请一位组员按 README 在自己的环境实测并记录。
 
 ## 7. NFR-05：追溯、审计与质量
 
